@@ -1406,7 +1406,8 @@ Given you're already strong in vanilla JS (DOM, closures, `this`, async, Fetch A
 5. **Ongoing — Modern React:** Part 6 concepts, ideally learned through a Next.js project once you're comfortable with core React (Server Components genuinely require solid fundamentals first, or they're confusing).
 
 Given your project style (vanilla, no-build-step tools like Just-Play and the speed test), I'd suggest your first React project be a **rebuild of Just-Play in React** — you already know the exact feature set (queue dedup, localStorage persistence, timers), so you can focus 100% on learning React patterns instead of also designing features from scratch.
- By Muhammad Sad Abdullah
+Note:
+This Markdown files on React is made by<i>Muhammad Saad Abdullah</i>.This files purpose is target to the newly to understand react.
  
 
 
